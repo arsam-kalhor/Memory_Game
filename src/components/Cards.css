@@ -1,0 +1,34 @@
+.card{
+    width: 200px;
+    height: 200px;
+    /*border: 1px solid snow;*/
+    border-radius: 5px;
+    position: relative;
+    transition: transform  0.5s ease;
+    perspective: 1000px;
+}
+.front , .back{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: transform 0.5s ease;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+.back{
+    position: absolute;
+    transform: rotateY(0deg);
+
+}
+.card.flipped .front {
+    transform: rotateY(0deg);
+}
+
+.card.flipped .back {
+    transform: rotateY(180deg);
+}
+.card:hover{
+    transform: scale(1.05);
+}
