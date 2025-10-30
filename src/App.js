@@ -1,6 +1,6 @@
-import React, {use, useEffect, useState} from 'react'
+import React, { useState } from 'react'
 import "./App.css";
-import Cards from './components/Cards';
+import Cards from './components/Cards.js';
 export default function App() {
   const [restart , setReStart] = useState(true);
   return (
