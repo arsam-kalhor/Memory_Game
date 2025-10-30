@@ -8,6 +8,7 @@ const cards = [
   { "src": "/img/shield-1.png", matched: false,  flipped : false, id : 4},
   { "src": "/img/sword-1.png", matched: false,  flipped : false, id : 5},
   { "src": "/img/helmet-1.png", matched: false , flipped : false , id : 6}
+    //
 ];
 
 export default function Cards({restart , setRestart}) {
